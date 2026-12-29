@@ -1,10 +1,9 @@
 (function(){
   var name = "Mahdi Taromi";
-  var seoFallback = containerFallback();
   var specialIndex = 1; // the 'a' in Mahdi
   var container = document.getElementById('devTypedName');
   var typeTimeout, pauseTimeout;
-  function containerFallback(){ return container ? container.querySelector('.seo-visually-hidden') : null; }
+  var seoFallback = container ? container.querySelector('.seo-visually-hidden') : null;
 
   function typeName(){
     container.innerHTML = '';
