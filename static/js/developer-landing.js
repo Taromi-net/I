@@ -80,7 +80,7 @@
   staggerGroups.forEach(function (selector) {
     document.querySelectorAll(selector).forEach(function (group) {
       Array.prototype.forEach.call(group.children, function (item, index) {
-        item.style.setProperty("--mt-reveal-delay", Math.min(index * 85, 255) + "ms");
+        item.style.setProperty("--mt-reveal-delay", Math.min(index * 60, 180) + "ms");
       });
     });
   });
@@ -103,7 +103,7 @@
           currentObserver.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+    }, { threshold: 0, rootMargin: "0px 0px 10% 0px" });
 
     revealItems.forEach(function (item) {
       observer.observe(item);
